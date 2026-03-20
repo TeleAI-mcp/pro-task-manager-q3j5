@@ -1,2 +1,3 @@
-# pro-task-manager-q3j5
-A task management tool for modern development workflows
+# Pro Task Manager Q3J5
+
+A task management tool for modern development workflows.
